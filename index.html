@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <title>quiz-game</title>
+  </head>
+  <body
+    class="bg-[#f5efe6] h-screen flex justify-center items-center p-4 font-sans"
+  >
+    <section
+      id="start"
+      class="px-32.5 py-5 flex flex-col items-center bg-white rounded-[15px] shadow-lg"
+    >
+      <h1 class="text-[#e86a33] text-[32px] mb-5 text-center font-bold">
+        Quiz Time!
+      </h1>
+      <p class="text-[17.6px] text-[#666] mb-7.5 text-center font-normal">
+        Test your knowledge with these fun questions
+      </p>
+      <button
+        id="btn1"
+        class="bg-[#e86a33] mb-2.5 font-medium text-white text-center text-[16px] py-3 px-6 rounded-[10px] cursor-pointer transition-all duration-300 items-center hover:bg-[#d45b28]"
+      >
+        Start Quiz
+      </button>
+    </section>
+
+    <section
+      id="question-section"
+      class="bg-white p-8 rounded-[15px] hidden shadow-lg flex-col"
+    >
+      <div class="mb-4">
+        <h1
+          id="question-title"
+          class="text-[#333] text-[24px] mb-4 font-bold text-center"
+        >
+          <!-- What is the capital of France? -->
+        </h1>
+        <div class="flex justify-between text-[#666] mb-2.5">
+          <p>
+            Question <span id="question-step"></span> of
+            <span id="question-step-end"></span>
+          </p>
+          <p>Score: <span id="question-score">0</span></p>
+        </div>
+      </div>
+      <ul id="question-answers" class="flex flex-col gap-2.5 mb-6.25">
+        <!-- <li
+          class="bg-[#f8f0e5] font-medium text-[17px] p-4 pr-116.75 h-14.25 text-[#333] border-2 border-[#eadbc8] rounded-[10px] cursor-pointer transition-all duration-300 hover:bg-[#eadbc8] hover:border-[#dac0ae]"
+        >
+          London
+        </li>
+        <li
+          class="bg-[#f8f0e5] font-medium text-[17px] p-4 pr-116.75 h-14.25 text-[#333] border-2 border-[#eadbc8] rounded-[10px] cursor-pointer transition-all duration-300 hover:bg-[#eadbc8] hover:border-[#dac0ae]"
+        >
+          Berlin
+        </li>
+        <li
+          class="bg-[#f8f0e5] font-medium text-[17px] p-4 pr-116.75 h-14.25 text-[#333] border-2 border-[#eadbc8] rounded-[10px] cursor-pointer transition-all duration-300 hover:bg-[#eadbc8] hover:border-[#dac0ae]"
+        >
+          Paris
+        </li>
+        <li
+          class="bg-[#f8f0e5] font-medium text-[17px] p-4 pr-116.75 h-14.25 text-[#333] border-2 border-[#eadbc8] rounded-[10px] cursor-pointer transition-all duration-300 hover:bg-[#eadbc8] hover:border-[#dac0ae]"
+        >
+          Madrid
+        </li> -->
+      </ul>
+
+      <div
+        class="h-2.5 bg-[#f8f0e5] rounded-[5px] mt-5 overflow-hidden shadow-2xs"
+      ></div>
+    </section>
+
+    <section class="bg-white p-8 rounded-[15px] text-center shadow-lg hidden">
+      <h1 class="text-[#e86a33] mb-7.5 text-[32px] font-bold">Quiz Results</h1>
+      <div class="bg-[#f8f0e5] rounded-[10px] p-[20px] mb-[30px]">
+        <p class="text-[19.2px] text-[#333] mb-[14px] font-medium">
+          You scored <span>5</span> out of <span>5</span>
+        </p>
+        <p class="text-[#e86a33] font-semibold text-[24px] px-[100px]">
+          Good effort! Keep learning!
+        </p>
+      </div>
+      <button
+        class="bg-[#e86a33] text-white rounded-[10px] text-[19.6px] transition-all duration-300 py-[13px] px-[30px]"
+      >
+        Restart Quiz
+      </button>
+    </section>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
